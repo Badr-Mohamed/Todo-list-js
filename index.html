@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <header>
+            <div>
+                <h1>Todo List</h1>
+                <p class="sub">Add tasks, mark done, and keep them saved.</p>
+            </div>
+            <div class="pill" id="counter">0 tasks</div>
+        </header>
+
+        <form id="todoForm">
+            <input id="todoInput" type="text" placeholder="Write a new task..." autocomplete="off" />
+            <button type="submit">Add</button>
+        </form>
+
+        <div class="row">
+            <span id="statusText">No tasks yet.</span>
+            <div class="actions">
+                <button class="ghost" id="clearDone" type="button">Clear done</button>
+                <button class="ghost danger" id="clearAll" type="button">Clear all</button>
+            </div>
+        </div>
+
+        <ul id="list"></ul>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>

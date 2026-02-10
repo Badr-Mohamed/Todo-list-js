@@ -1,0 +1,212 @@
+:root {
+    --bg: #0b1220;
+    --card: #101a33;
+    --text: #e9eefc;
+    --muted: #9aa7c7;
+    --line: #233055;
+    --accent: #6ea8fe;
+    --danger: #ff6b6b;
+    --ok: #2dd4bf;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family:
+        system-ui,
+        -apple-system,
+        Segoe UI,
+        Roboto,
+        Arial;
+    background: radial-gradient(
+        1200px 600px at 20% 0%,
+        #16224a 0%,
+        var(--bg) 55%
+    );
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+.app {
+    width: min(560px, 100%);
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.04),
+        rgba(255, 255, 255, 0.02)
+    );
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 16px 50px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(10px);
+}
+header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+h1 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 0.3px;
+}
+.sub {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+.pill {
+    font-size: 12px;
+    color: var(--muted);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 6px 10px;
+    border-radius: 999px;
+    height: fit-content;
+    white-space: nowrap;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin: 16px 0 14px;
+}
+input {
+    flex: 1;
+    padding: 12px 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(16, 26, 51, 0.6);
+    color: var(--text);
+    outline: none;
+}
+input::placeholder {
+    color: #b7c3e6a6;
+}
+input:focus {
+    border-color: rgba(110, 168, 254, 0.6);
+    box-shadow: 0 0 0 4px rgba(110, 168, 254, 0.12);
+}
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 12px;
+    padding: 12px 14px;
+    background: linear-gradient(
+        180deg,
+        rgba(110, 168, 254, 1),
+        rgba(110, 168, 254, 0.78)
+    );
+    color: #0b1220;
+    font-weight: 700;
+}
+button:active {
+    transform: translateY(1px);
+}
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0 8px;
+    color: var(--muted);
+    font-size: 13px;
+}
+.row .actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.ghost {
+    background: transparent;
+    color: var(--muted);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+.ghost:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.danger {
+    color: #ffd2d2;
+    border-color: rgba(255, 107, 107, 0.35);
+}
+.danger:hover {
+    border-color: rgba(255, 107, 107, 0.55);
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 12px;
+    max-height: 360px;
+    overflow: auto;
+}
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(16, 26, 51, 0.35);
+    border-radius: 14px;
+    margin-bottom: 10px;
+}
+.left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+.check {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--ok);
+    cursor: pointer;
+}
+.text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 340px;
+}
+.done .text {
+    text-decoration: line-through;
+    color: #a8b5d7;
+    opacity: 0.75;
+}
+.btns {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+.iconBtn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: var(--text);
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+.iconBtn:hover {
+    border-color: rgba(110, 168, 254, 0.5);
+}
+.iconBtn.del:hover {
+    border-color: rgba(255, 107, 107, 0.6);
+    color: #ffd2d2;
+}
+.empty {
+    color: var(--muted);
+    text-align: center;
+    padding: 18px 8px 6px;
+    border: 1px dashed rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+}
